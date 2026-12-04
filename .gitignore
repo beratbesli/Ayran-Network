@@ -31,7 +31,6 @@ htmlcov/
 # Local configuration and secrets
 .env
 .env.*
-!.env.example
 *.local
 
 # Editors and operating systems
